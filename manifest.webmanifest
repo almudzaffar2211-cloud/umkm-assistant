@@ -1,0 +1,12 @@
+{
+  "name": "UMKM Assistant",
+  "short_name": "UMKM",
+  "description": "Catat pesanan, pelanggan, dan keuntungan usaha kecil.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f0e6",
+  "theme_color": "#f4f0e6"
+}
